@@ -1,6 +1,6 @@
 ### __[`DeOS v0.00.0000`](https://github.com/libdeos/libdeos)__ :/: --------- :/: _[`MENU`](https://github.com/libdeos/deos-rsksmart/wiki/Menu)_ :/: _`STATUS`_ :/: _`LOGS`_ :/: _`PERMA`_
 ---
-[![deos-graphviz](img/self-header.jpg)](https://github.com/libdeos/deos-rsksmart)
+[![deos-graphviz](https://github.com/libdeos/deos-graphviz/raw/master/var/assets/self-header.jpg)](https://github.com/libdeos/deos-rsksmart)
 ---
 > *The languages of intelligence (writing) and self-interest (money) are the*
 > *mind's greatest creations; both must be decentralized or all is lost.*
